@@ -3,6 +3,6 @@ Appunti e trascrizioni del bunker
 
 
 ## Indice dei Volumi
-* volume1: https://github.com/wing-pioneer/veliero-log/blob/main/volume1.md
-* volume2: https://github.com/wing-pioneer/veliero-log/blob/main/volume2.md
-* volume3: https://github.com/wing-pioneer/veliero-log/blob/main/volume3.md
+* volume1: https://wing-pioneer.github.io/veliero-log/volume1
+* volume2: https://wing-pioneer.github.io/veliero-log/volume2
+* volume3: https://wing-pioneer.github.io/veliero-log/volume3

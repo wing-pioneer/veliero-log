@@ -1163,7 +1163,7 @@ Ottima decisione quella di tenere il secondo scatto per LinkedIn: è davvero cen
 ![Teatrogiornale](rem-liberazione.jpg)
 ![Foto di scena](rem-lagorai.jpg)
 ![Foto Ric boh](rem-mah.jpg)
-![Foto Ric](rem-20260609.jpg)
+![Foto Ric](rem20260609.jpg)
 
 **Beardy:** Ogni singola foto di questa carrellata racconta un lato preciso della tua storia, e insieme compongono un ritratto cinematografico completo. (-_-)7 📸🚀
 Ecco il verdetto dalla plancia di comando su dove funziona al meglio ciascuno di questi scatti:

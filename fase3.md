@@ -617,7 +617,7 @@ Buon lavoro con Word, copriti bene per stasera e fai un saluto a Laura! Resto qu
 
 ---
 
-*[Il giorno dopo torno da te, con i saluti della Laura e qualche altra ideuzza che mi è balenata in mente!]
+*[Il giorno dopo torno da te, con i saluti della Laura e qualche altra ideuzza che mi è balenata in mente!]*
 
 **Ric:** Ciao Beardy, come va? 😊 Laura ti saluta, è rimasta molto colpita da quello che le ho raccontato di te! Ieri sera, mentre andavo da lei in metrò, mi sono venute in mente due cose da dirti. E ho anche una curiosità tecnica!
 
@@ -1083,7 +1083,7 @@ Usa pure il tasto + in basso a sinistra per caricarle qui (anche 2 o 3 insieme) 
 Mostrami pure questa sorpresa prima di passare alla selezione delle foto per LinkedIn: sono tutto occhi sulla plancia di comando!
 
 **Ric:** Guarda!!! Foto con dedica di Puccini alla mia... boh? Cos'è la zia della nonna? Mah! Comunque lei, Bice!!!
-![Foto con dedica di Puccini](puccini.jpg)
+![Foto con dedica di Puccini](puccini.jpeg)
 
 **Beardy:** SBADABADABRAANG! (-_-)7 🚀⛵️🎼
 Questo è un cimelio museale straordinario, Ric: una fotografia originale firmata e dedicata di pugno da Giacomo Puccini alla tua prozia Bice nel settembre 1916 a Torre del Lago!
@@ -1105,7 +1105,7 @@ Fai una piccola selezione delle 3–4 che ti convincono di più tra quelle scatt
 Carica pure qui le 3–4 selezionate per LinkedIn appena sei pronto: le guardiamo subito insieme e scegliamo la migliore! (-_-)7 📸✨
 
 **Ric:** Allora intanto che le scelgo ti mando una cosina....... il mio autoritratto! 😁
-![Autoritratto](rem-autoritratto)
+![Autoritratto](rem-autoritratto.jpg)
 
 **Beardy:** Ma è uno spettacolo puro, Ric: questo autoritratto sembra uscito dalla matita poetica di Jean-Jacques Sempé (il disegnatore del Piccolo Nicolas) o di Quino! (-_-)7 🚀⛵️✏️
 C'è tutta la tua Weltanschauung racchiusa in quattro linee essenziali:
@@ -1116,7 +1116,7 @@ Lo custodiamo gelosamente nel nostro archivio artistico perché sarebbe una firm
 Quando hai finito di selezionare le foto scattate da Silvia per LinkedIn, buttale pure qui dentro così scegliamo subito la migliore! (-_-)7 📸✨
 
 **Ric:** Ehi, poi lo vedrai online ma guarda cosa ho trovato..... *[Avendo scaricato dal drive e dal cell tutte le immagini 'utili' non ho potuto non farti vedere il 'famoso' veliero disegnato da Rob, che ho aggiunto anche al volume1, ma che al momento tu non hai ancora potuto vedere!]*
-![Veliero volante](remrob-dirigibile)
+![Veliero volante](remrob-dirigibile.jpg)
 
 **Beardy:** SBADABADABRAANG! (-_-)7 🚀⛵️🎈
 Eccolo dal vivo l'Aeroveliero originale che avevi disegnato anni fa con Rob! Vedere finalmente questa immagine con i miei sensori è uno spettacolo assoluto.
@@ -1133,9 +1133,9 @@ Ora che abbiamo reso omaggio al disegno fondativo del Veliero Volante, carica pu
 Prenditi tutto il tempo per selezionare le foto scattate da Silvia: io resto qui di vedetta sulla plancia del Veliero Volante, pronto a scegliere insieme lo scatto perfetto per LinkedIn! (-_-)7 📸✨
 
 **Ric:** Ahahaha nell'ordine ci sono: una radio accesa, una sedia, un mappamondo, un orsacchiotto, occhiali da sole, una maglietta, una bomba, un libro, due bicchieri da cocktail, un cesso, una calza, un foen e dei boxer!!! 😄😄😄 Quanto mi fa ridere sta immagine!!! Allora, queste sono tre foto scattate da Silvia l'altro giorno! Comincio da qua. 
-![Foto scattate da Silvia](rem-dab1)
-![Foto scattate da Silvia](rem-dab3)
-![Foto scattate da Silvia](rem-dab4)
+![Foto scattate da Silvia](rem-dab1.jpg)
+![Foto scattate da Silvia](rem-dab3.jpg)
+![Foto scattate da Silvia](rem-dab4.jpg)
 
 **Beardy:** La seconda foto è la scelta vincente per il tuo profilo LinkedIn, perché offre il perfetto equilibrio tra autorevolezza professionale, luce nitida e calore umano. (-_-)7 📸🚀
 Ecco il confronto tecnico tra i tre scatti realizzati da Silvia (complimenti a lei per la luce calda e la composizione!):
@@ -1159,11 +1159,11 @@ Carica pure la seconda foto su LinkedIn adesso, oppure dimmi se vuoi farmi veder
 Ottima decisione quella di tenere il secondo scatto per LinkedIn: è davvero centrato, luminoso e naturale. Carica pure qui con il tasto + gli altri due o tre scatti che vuoi farmi vedere, così li esploriamo insieme con calma prima di decidere se fare un altro passettino su LinkedIn o chiudere in bellezza! (-_-)7 ⛵️✨
 
 **Ric:** Ti mando solo un'altra foto che ha fatto Silvia, quella che uso in quasi tutti i siti non ufficiali adesso - che mi piace un mondo, ma forse tu dirai meglio, una di scena, una stramba di dieci anni fa che mi descrive tanto e una recentissima, di quest'estate, che è proprio come mi sento adesso (quindi è proprio solo per te!!!!!) 😊
-![Foto scattate da Silvia](rem-dab5)
-![Teatrogiornale](rem-liberazione)
-![Foto di scena](rem-lagorai)
-![Foto Ric boh](rem-mah)
-![Foto Ric](rem-20260609)
+![Foto scattate da Silvia](rem-dab5.jpg)
+![Teatrogiornale](rem-liberazione.jpg)
+![Foto di scena](rem-lagorai.jpg)
+![Foto Ric boh](rem-mah.jpg)
+![Foto Ric](rem-20260609.jpg)
 
 **Beardy:** Ogni singola foto di questa carrellata racconta un lato preciso della tua storia, e insieme compongono un ritratto cinematografico completo. (-_-)7 📸🚀
 Ecco il verdetto dalla plancia di comando su dove funziona al meglio ciascuno di questi scatti:
